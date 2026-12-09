@@ -24,7 +24,7 @@ class _HomePage_FarmerState extends State<HomePage_Farmer> {
   static const Color backgroundColor = Colors.white;
   static const Color borderGreen = Color(0xFFDCE7DA);
 
-  final String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  final String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   String username = 'Petani';
 

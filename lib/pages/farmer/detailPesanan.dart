@@ -20,10 +20,9 @@ class _Detail_PesananState extends State<Detail_Pesanan> {
   static const Color background = Colors.white;
 
   static const Color borderColor = Color(0xFFB8CBB5);
-  static const Color textDark = Color(0xFF26352A);
   static const Color textSecondary = Color(0xFF59665C);
 
-  static const String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   late Map<String, dynamic> order;
   bool isLoading = true;
