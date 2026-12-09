@@ -15,7 +15,7 @@ class Produk_Admin extends StatefulWidget {
 }
 
 class _Produk_AdminState extends State<Produk_Admin> {
-  static const String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   int selectedIndex = 2;
   bool isLoading = true;
