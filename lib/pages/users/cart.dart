@@ -13,7 +13,7 @@ import 'package:tanimart_sas/pages/users/orders.dart';
 import 'package:tanimart_sas/pages/users/profile.dart';
 
 class CartApi {
-  static const String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   static Future<Map<String, String>> headers() async {
     final prefs = await SharedPreferences.getInstance();

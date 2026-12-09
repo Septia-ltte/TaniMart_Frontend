@@ -25,7 +25,7 @@ class _Pesanan_FarmerState extends State<Pesanan_Farmer> {
   static const Color lightGreen = Color(0xFF59834A);
   static const Color borderGreen = Color(0xFFDCE7DA);
 
-  final String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  final String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   List<dynamic> orders = [];
   bool isLoading = true;

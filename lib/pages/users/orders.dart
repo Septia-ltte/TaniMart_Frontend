@@ -22,7 +22,7 @@ class _Orders_UsersState extends State<Orders_Users>
   with SingleTickerProviderStateMixin, WidgetsBindingObserver {
   int selectedIndex = 3;
 
-  static const String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   static const Color primaryGreen = Color(0xFF174D2A);
   static const Color lightGreen = Color(0xFF59834A);

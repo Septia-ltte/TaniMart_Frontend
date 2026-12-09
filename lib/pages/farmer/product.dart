@@ -20,7 +20,7 @@ class Product_Farmer extends StatefulWidget {
 class _Product_FarmerState extends State<Product_Farmer> {
   int selectedIndex = 1;
 
-  static const String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   final Color primary = const Color(0xFF174D2A);
   final Color background = const Color(0xFFF5F6F4);

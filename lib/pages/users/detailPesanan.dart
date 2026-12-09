@@ -22,7 +22,7 @@ class DetailPesanan_Users extends StatefulWidget {
 class _DetailPesanan_UsersState
     extends State<DetailPesanan_Users> {
   static const String baseUrl =
-      'http://10.0.2.2:5000/api/v1';
+      'https://tanimart-be.vercel.app/api/v1';
 
   static const Color primaryGreen = Color(0xFF174D2A);
   static const Color lightGreen = Color(0xFF59834A);

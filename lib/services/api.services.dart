@@ -8,7 +8,7 @@ import '../models/posts.model.dart';
 import '../models/categories.model.dart';
 
 class ApiService {
-  static const String baseUrl = 'http://10.0.2.2:5000/api/v1';
+  static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   static Future<void> saveToken(String token) async {
     final prefs = await SharedPreferences.getInstance();
