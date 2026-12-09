@@ -18,7 +18,6 @@ class _HomePage_AdminState extends State<HomePage_Admin> {
   static const String baseUrl = 'https://tanimart-be.vercel.app/api/v1';
 
   static const Color primaryGreen = Color(0xFF174D2A);
-  static const Color lightGreen = Color(0xFF4D922E);
   static const Color borderGreen = Color(0xFFDCE7DA);
 
   int selectedIndex = 0;
